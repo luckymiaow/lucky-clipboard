@@ -9,6 +9,8 @@
 
 不是截图工具本身，而是配合 Snipaste / PixPin / Win+Shift+S 使用的**剪贴板桥**。
 
+> 下载：[Releases](https://github.com/luckymiaow/lucky-clipboard/releases) · 源码：[GitHub](https://github.com/luckymiaow/lucky-clipboard)
+
 ---
 
 ## 快速开始
