@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Lucky</AssemblyName>
+    <RootNamespace>Lucky</RootNamespace>
+    <ApplicationIcon>..\..\assets\lucky.ico</ApplicationIcon>
+    <Version>0.2.0</Version>
+    <Authors>luckymiaow</Authors>
+    <Company>luckymiaow</Company>
+    <Copyright>Copyright © 2026 luckymiaow</Copyright>
+    <RepositoryUrl>https://github.com/luckymiaow/lucky-clipboard</RepositoryUrl>
+    <Product>Lucky 剪贴板路径桥</Product>
+    <Description>截图后在终端粘贴临时文件路径，在聊天/文档中仍粘贴图片</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\assets\lucky.ico" LogicalName="Lucky.Assets.lucky.ico" />
+  </ItemGroup>
+
+</Project>
